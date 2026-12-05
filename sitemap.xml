@@ -1,24 +1,56 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
   <url>
     <loc>https://shakhh327-code.github.io/afshin-khorami/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-bodybuilding-front-pose.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-bodybuilding-side-chest.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-certificates-honors.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-gym-1405.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-gym-training.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-newspaper-interview-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-newspaper-interview-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-match.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-team.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-victory-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-victory-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-victory-3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/yongafshin.jpg</image:loc></image:image>
-    <image:image><image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-young-wrestler-physique.jpg</image:loc></image:image>
+
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-bodybuilding-front-pose.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-bodybuilding-side-chest.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-certificates-honors.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-gym-1405.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-gym-training.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-newspaper-interview-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-newspaper-interview-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-match.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-team.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-victory-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-victory-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-wrestling-victory-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/yongafshin.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://shakhh327-code.github.io/afshin-khorami/images/afshin-khorami-young-wrestler-physique.jpg</image:loc>
+    </image:image>
+
   </url>
 </urlset>
